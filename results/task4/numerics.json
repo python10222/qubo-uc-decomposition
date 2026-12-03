@@ -1,0 +1,12 @@
+{
+  "instance": "20_0_1_w",
+  "B": 6,
+  "penalty": "slack",
+  "lambda2_multiplier": 4096,
+  "convex_energy": 2906441.5615644576,
+  "before_energy": 2906441.5571266287,
+  "after_energy": 2906441.5610328787,
+  "before_relative_error": 1.526894247881041e-09,
+  "after_relative_error": 1.828968141609655e-10,
+  "change": "math.fsum constant-offset accumulation; Q coefficients and exact model unchanged"
+}

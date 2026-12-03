@@ -71,3 +71,13 @@ def test_timeout_does_not_promote_warm_start():
     r=solve_patterns(q,limit=0,warm_bits=warm)
     assert r['status']=='timelimit' and r['E_Q'] is None and r['z_Q'] is None
     assert r['feasible'] is None and r['incumbent_feasible'] and r['gap'] is not None
+
+
+def test_large_penalty_offset_accumulation():
+    # Regression: naive accumulation of the ~3e13 offset lost enough precision
+    # to fail the 1e-9 relative check on this near-ground state.
+    from experiments.run import cell,reference
+    q,_,_=cell(load_all()[5],6,'slack',4096)
+    baseline=reference(q.instance,6)
+    bits=q.encode(baseline['on'],baseline['grid_indices'])
+    assert np.isclose(q.energy(bits),objective_values(q,bits)[0],rtol=1e-9,atol=1e-4)
