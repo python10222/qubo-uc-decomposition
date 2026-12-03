@@ -21,8 +21,8 @@ LOG = logging.getLogger(__name__)
 class QUBO:
     def __init__(self, instance: Instance, T: int, B: int, lambda1: float,
                  lambda2: float, encoding="linear", penalty="slack"):
-        if encoding != "linear" or penalty != "slack":
-            raise ValueError("only encoding='linear', penalty='slack' is implemented")
+        if encoding != "linear" or penalty not in {"slack", "unbalanced"}:
+            raise ValueError("unsupported encoding or penalty")
         if isinstance(T, bool) or not isinstance(T, int) or not 1 <= T <= instance.hours:
             raise ValueError("T must be an integer within the instance horizon")
         if any(not math.isfinite(v) or v < 0 for v in (lambda1, lambda2)):
@@ -31,9 +31,13 @@ class QUBO:
             replace(u, pmin=u.pmin[:T], pmax=u.pmax[:T], cost=u.cost[:T],
                     startup=u.startup[:T], must_run=u.must_run[:T]) for u in instance.units))
         self.T, self.B = T, B
+        self.penalty = penalty
+        self.h0 = float(instance.q)
         self.lambda1, self.lambda2 = float(lambda1), float(lambda2)
         self.grids = [full_range_grid(u, B, instance.q) for u in self.instance.units]
         self.slack_step, self.slack_bits = slack_grid(self.instance, B)
+        if penalty == "unbalanced":
+            self.slack_bits = np.zeros(T, dtype=int)
         self.denominator = 2**B - 1
         self.variables, self.u, self.b, self.e = [], {}, {}, {}
         self.fixed_on = {}
@@ -86,6 +90,8 @@ class QUBO:
             for m in range(int(self.slack_bits[t])):
                 residual[self.e[t, m]] = -float(self.slack_step * 2**m)
             self._product(residual, residual, self.lambda2)
+            if penalty == "unbalanced":
+                self._product(residual, {None: 1}, -2*self.lambda2*self.h0)
         self.Q = {pair: float(value) for pair, value in self.Q.items() if value != 0}
 
     @property
@@ -150,6 +156,10 @@ class QUBO:
                     bits[self.b[i, t, m]] = (k >> m) & 1
         _, p, _ = self.decode(bits)
         for t in range(self.T):
+            if self.penalty == "unbalanced":
+                if sum(p[:, t]) < int(self.instance.demand[t]):
+                    raise ValueError("negative surplus")
+                continue
             ticks = (sum(p[:, t]) - int(self.instance.demand[t])) / self.slack_step
             if ticks.denominator != 1 or not 0 <= ticks < 2**int(self.slack_bits[t]):
                 raise ValueError("surplus is negative or outside the slack lattice")
@@ -190,6 +200,18 @@ class QUBO:
 
     def energy(self, bits):
         """Evaluate the expanded QUBO, including the constant offset."""
+        bits = np.asarray(bits)
+        if bits.ndim == 2:
+            if bits.shape[1] != self.num_variables or not np.isin(bits, [0, 1]).all():
+                raise ValueError("invalid binary matrix")
+            from scipy.sparse import coo_matrix
+            if not hasattr(self, '_energy_matrix') or self._energy_matrix.shape[0] != self.num_variables:
+                pairs = list(self.Q)
+                self._energy_matrix = coo_matrix(
+                    (list(self.Q.values()), ([i for i, _ in pairs], [j for _, j in pairs])),
+                    shape=(self.num_variables, self.num_variables)).tocsr()
+            values = bits.astype(np.float64)
+            return self.offset + np.sum((self._energy_matrix @ values.T).T * values, axis=1)
         bits = self._bits(bits)
         return math.fsum([self.offset] + [v for (i, j), v in self.Q.items() if bits[i] and bits[j]])
 

@@ -1,0 +1,1 @@
+{"instances":["10_0_1_w"],"B":[3,4],"penalty_types":["slack","unbalanced"],"lambda1":null,"lambda2_multipliers":[8,512],"pipelines":["raw","+ED"],"seeds":{"SA":[0,1,2],"SB":[0,1,2]},"exact_limit":1200}

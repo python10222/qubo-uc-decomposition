@@ -43,3 +43,13 @@ When solving QUBO-formulated unit commitment problems on 24-hour, 10- and 20-uni
 - Tests that must pass before any experiment: (a) energy of the discretized optimum equals `z_disc` to 1e-6 with slack penalties; (b) on a 2-unit, 2-hour instance, brute-force ground state equals `z_disc` when penalties exceed the threshold; (c) the three gap terms sum to the total gap.
 - Never report a number you did not compute. If something cannot run (missing package, no internet, timeout), say so in the report and leave the cell empty.
 - Each task ends with a short markdown report in `reports/` listing what ran, what failed, and any decision you had to make that this file does not cover.
+
+## Corrections after Task 3 (2 Nov 2026)
+- Slack arm: G_pen is either 0 or NaN. Every physically feasible state has energy >= its true cost >= z_disc, and the discretized optimum has energy z_disc, so a feasible ground state has true cost exactly z_disc. In the slack arm, penalty weight affects cost only through infeasibility and solver difficulty.
+- The certificate is one-directional: a sample with energy below z_disc proves the ground state is infeasible; finding none proves nothing. Never report G_pen = 0 on that basis; use exact z_Q.
+- The estimate lambda2 = b_max/Delta_min underestimates the exact threshold by 4-524x and is not monotone in B (Task 3). Use it only as the unit of scale for penalty grids.
+- lambda1 = 2 * max_i(a_i + S_i) in all runs unless a config says otherwise.
+- Unbalanced penalty: P_t = -alpha*h_t + beta*h_t^2, h_t = sum_i p_it - D_t, beta = lambda2, alpha = 2*beta*h0, h0 = q = 1 MW. No slack bits.
+- Solver pipelines: "raw" = best physically feasible sample as returned. "+ED" = for every sample, keep its commitment u, discard output and slack bits, and solve the exact discretized dispatch for that fixed u (hourly, same grid, proven optimal; cache by (hour, commitment pattern); Task 1's hourly machinery may be reused). If a commitment cannot meet demand in some hour, that sample is infeasible. +ED reuses the same samples as raw. Each pipeline is a separate solver in the decomposition; never mix them.
+- Seeds: SA 10 seeds x 100 reads; SB 3 seeds x 128 agents (each seed is a batch). This replaces the >=10-seed rule for SB only.
+- Always report z_S - z_disc (penalty + solver combined) and the energy gap E_S - E_Q next to the three terms; both stay defined when G_pen is NaN.

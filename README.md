@@ -43,3 +43,36 @@ level equals Pmax exactly. Saved integer indices and scaled outputs permit exact
 grid and surplus checks; the slack step is `1/(2**B-1)` MW. CSV steps are exact
 rational strings. The superseded whole-MW-grid results and source snapshots are
 archived under `results/first_run/`; see "Change from the first run" in the report.
+
+### Task 4a: exact states, solvers, and decomposition
+
+The corrections at the end of `AGENTS.md` supersede the early documentation's
+certificate claim. Failure to find an energy below `z_disc` never proves penalty
+exactness. The energy certificate applies only to the slack arm.
+
+`src/exact.py` implements convex SCIP models and certified hourly commitment
+patterns. `src/solvers.py` runs seeded SA/SB batches and exact fixed-commitment
+hourly dispatch (`+ED`). Both pipelines use the same saved samples. Undefined
+physical cost gaps are JSON null / blank CSV cells, with explicit flags.
+
+Use the pinned environment with `OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1`:
+
+```sh
+python -m pytest -q
+python -m experiments.task4_validate
+python -m experiments.task4_exact_timings
+python -m experiments.calibrate
+python -m experiments.run experiments/task4_smoke.json
+python -m experiments.run experiments/task4_timing.json
+python -m experiments.task4_audit
+python -m experiments.task4_report
+```
+
+Calibration checkpoints each declared candidate/seed and freezes its selection
+in `experiments/solver_config.json`; reruns do not retune. The JSON runner accepts
+instances, B, penalty_types, lambda1 (null means the prescribed default),
+lambda2_multipliers, pipelines, and per-solver seeds. Defaults are ten SA seeds
+and three SB seeds. It atomically checkpoints grounds, samples and pipeline rows;
+completed samples are reused on resume. Proven Task 1 references are fingerprint
+checked. See `reports/task4a.md` for measured results and the unexecuted draft-grid
+wall-time projection.
