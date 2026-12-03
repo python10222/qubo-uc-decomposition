@@ -1,0 +1,48 @@
+[
+  {
+    "solver": "SA",
+    "candidate": "sweeps1000",
+    "settings": {
+      "num_reads": 100,
+      "num_sweeps": 1000,
+      "num_sweeps_per_beta": 1,
+      "beta_schedule_type": "geometric",
+      "beta_range": null,
+      "initial_states_generator": "random",
+      "randomize_order": false,
+      "proposal_acceptance_criteria": "Metropolis"
+    },
+    "median_best_energy": 2857033.7223283807,
+    "seed_seconds": [
+      6.591794786000719,
+      6.6541005789995324,
+      7.697820180000235
+    ],
+    "projection_ratio": 6.062593901002964,
+    "projected_seconds": 46.668757674286965,
+    "eligible": true
+  },
+  {
+    "solver": "SA",
+    "candidate": "sweeps10000",
+    "settings": {
+      "num_reads": 100,
+      "num_sweeps": 10000,
+      "num_sweeps_per_beta": 1,
+      "beta_schedule_type": "geometric",
+      "beta_range": null,
+      "initial_states_generator": "random",
+      "randomize_order": false,
+      "proposal_acceptance_criteria": "Metropolis"
+    },
+    "median_best_energy": 2776877.579998378,
+    "seed_seconds": [
+      65.28486660700037,
+      61.39292774900059,
+      61.61591185799989
+    ],
+    "projection_ratio": 6.062593901002964,
+    "projected_seconds": 395.7956341193925,
+    "eligible": false
+  }
+]
