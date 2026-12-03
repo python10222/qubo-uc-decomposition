@@ -44,5 +44,30 @@
     "projection_ratio": 6.062593901002964,
     "projected_seconds": 395.7956341193925,
     "eligible": false
+  },
+  {
+    "solver": "SB",
+    "candidate": "ballistic_False",
+    "settings": {
+      "agents": 128,
+      "max_steps": 10000,
+      "mode": "ballistic",
+      "heated": false,
+      "early_stopping": true,
+      "sampling_period": 50,
+      "convergence_threshold": 50,
+      "timeout": null,
+      "best_only": false,
+      "verbose": false
+    },
+    "median_best_energy": 7911897273.737298,
+    "seed_seconds": [
+      82.74460722499953,
+      81.9428065459997,
+      87.52442918500037
+    ],
+    "projection_ratio": 6.138803894177555,
+    "projected_seconds": 537.295306716548,
+    "eligible": true
   }
 ]
