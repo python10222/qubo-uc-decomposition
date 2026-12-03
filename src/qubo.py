@@ -42,6 +42,7 @@ class QUBO:
         self.variables, self.u, self.b, self.e = [], {}, {}, {}
         self.fixed_on = {}
         self.Q, self.offset = {}, 0.0
+        self._offset_terms = []
 
         def variable(label):
             index = len(self.variables)
@@ -92,6 +93,7 @@ class QUBO:
             self._product(residual, residual, self.lambda2)
             if penalty == "unbalanced":
                 self._product(residual, {None: 1}, -2*self.lambda2*self.h0)
+        self.offset = math.fsum(self._offset_terms)
         self.Q = {pair: float(value) for pair, value in self.Q.items() if value != 0}
 
     @property
@@ -103,7 +105,7 @@ class QUBO:
             for j, b in right.items():
                 value = float(scale)*a*b
                 if i is None and j is None:
-                    self.offset += value
+                    self._offset_terms.append(value)
                 else:
                     pair = (j, j) if i is None else (i, i) if j is None else tuple(sorted((i, j)))
                     self.Q[pair] = self.Q.get(pair, 0.0) + value

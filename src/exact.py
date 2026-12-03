@@ -205,6 +205,7 @@ def solve_patterns(q,limit=1200,warm_bits=None,progress=None):
         for t in missing:
             if not generate(t): failed=True; break
     if best is None and warm_bits is not None: best=np.asarray(warm_bits)
-    return result(q,hourly[0][1],stopped if failed else 'optimal',dual,start,build,seconds,limit,best,
+    status=('unproven' if stopped=='optimal' else stopped) if failed else 'optimal'
+    return result(q,hourly[0][1],status,dual,start,build,seconds,limit,best,
                   method='SCIP_convex_hourly_patterns',pricing_certificates=pricing,
                   master_certificates=masters,patterns_per_hour=list(map(len,patterns)))

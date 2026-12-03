@@ -1,0 +1,602 @@
+[
+  {
+    "instance": "10_0_1_w",
+    "B": 3,
+    "penalty": "slack",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 1.1520883346698338e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 3,
+    "penalty": "slack",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 1.3923161412030243e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 3,
+    "penalty": "slack",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 1.2469420243833091e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 3,
+    "penalty": "slack",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 1.1499235900168393e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 3,
+    "penalty": "slack",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 1.2228613176965004e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 3,
+    "penalty": "unbalanced",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 3.3708758687380494e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 3,
+    "penalty": "unbalanced",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 3.3398116196227547e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 3,
+    "penalty": "unbalanced",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 3.382326651727627e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 3,
+    "penalty": "unbalanced",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 3.2146358876823342e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 3,
+    "penalty": "unbalanced",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 3.1435320314436124e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 4,
+    "penalty": "slack",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 1.460937544673949e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 4,
+    "penalty": "slack",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 1.6634806544578834e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 4,
+    "penalty": "slack",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 1.2601527219392458e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 4,
+    "penalty": "slack",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 1.4559676981523618e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 4,
+    "penalty": "slack",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 1.2782350406545737e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 4,
+    "penalty": "unbalanced",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 3.314181614850223e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 4,
+    "penalty": "unbalanced",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 4.667300441777794e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 4,
+    "penalty": "unbalanced",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 4.2095378073290524e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 4,
+    "penalty": "unbalanced",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 3.540868341647382e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 4,
+    "penalty": "unbalanced",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 4.561791987713822e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 6,
+    "penalty": "slack",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 1.3505654679304585e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 6,
+    "penalty": "slack",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 1.5216492163412629e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 6,
+    "penalty": "slack",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 1.4071370551848029e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 6,
+    "penalty": "slack",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 1.4004881303311742e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 6,
+    "penalty": "slack",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 1.876089919576929e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 6,
+    "penalty": "unbalanced",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 8.890349858739391e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 6,
+    "penalty": "unbalanced",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 7.981624217550348e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 6,
+    "penalty": "unbalanced",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 8.391975610712384e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 6,
+    "penalty": "unbalanced",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 8.156378600430275e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "10_0_1_w",
+    "B": 6,
+    "penalty": "unbalanced",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 8.205053127720747e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 3,
+    "penalty": "slack",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 1.6601922048861394e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 3,
+    "penalty": "slack",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 1.5401721780208288e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 3,
+    "penalty": "slack",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 1.5666569693833923e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 3,
+    "penalty": "slack",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 1.826843751194995e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 3,
+    "penalty": "slack",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 1.6239201581888633e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 3,
+    "penalty": "unbalanced",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 4.78723324267102e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 3,
+    "penalty": "unbalanced",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 5.377741389508223e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 3,
+    "penalty": "unbalanced",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 6.344576595902409e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 3,
+    "penalty": "unbalanced",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 5.664309514524688e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 3,
+    "penalty": "unbalanced",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 5.283263905506238e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 4,
+    "penalty": "slack",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 1.4816932333956841e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 4,
+    "penalty": "slack",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 1.342359027355715e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 4,
+    "penalty": "slack",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 1.2945412098928888e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 4,
+    "penalty": "slack",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 1.5104289741197308e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 4,
+    "penalty": "slack",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 1.3350642716276455e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 4,
+    "penalty": "unbalanced",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 6.104463021009919e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 4,
+    "penalty": "unbalanced",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 6.1084359304946e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 4,
+    "penalty": "unbalanced",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 7.135165153163273e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 4,
+    "penalty": "unbalanced",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 6.942398463212759e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 4,
+    "penalty": "unbalanced",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 7.14555323769057e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 6,
+    "penalty": "slack",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 1.3085539708139205e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 6,
+    "penalty": "slack",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 1.2191934386426745e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 6,
+    "penalty": "slack",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 1.2530860136120597e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 6,
+    "penalty": "slack",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 1.295559537490495e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 6,
+    "penalty": "slack",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 1.3872635469861507e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 6,
+    "penalty": "unbalanced",
+    "multiplier": 1,
+    "random_states": 10000,
+    "max_relative_error": 6.467733885422593e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 6,
+    "penalty": "unbalanced",
+    "multiplier": 8,
+    "random_states": 10000,
+    "max_relative_error": 7.859936096221902e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 6,
+    "penalty": "unbalanced",
+    "multiplier": 64,
+    "random_states": 10000,
+    "max_relative_error": 6.146407577752378e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 6,
+    "penalty": "unbalanced",
+    "multiplier": 512,
+    "random_states": 10000,
+    "max_relative_error": 7.455335699215532e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  },
+  {
+    "instance": "20_0_1_w",
+    "B": 6,
+    "penalty": "unbalanced",
+    "multiplier": 4096,
+    "random_states": 10000,
+    "max_relative_error": 7.748848756629088e-15,
+    "seed": 20261102,
+    "identity_api": "QUBO.energy_batch_v1"
+  }
+]
