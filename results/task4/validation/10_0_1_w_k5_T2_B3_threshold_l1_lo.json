@@ -1,0 +1,204 @@
+{
+  "status": "optimal",
+  "gap": 0.0,
+  "wall_seconds": 3.7847763260001557,
+  "build_seconds": 0.007726917000127287,
+  "solve_seconds": 3.7072929999999995,
+  "dual_bound": 37268.18091769385,
+  "metadata": {
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "logical_cpu_count": 3,
+    "scip_threads": 1,
+    "python": "3.12.14",
+    "libraries": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pyscipopt": "6.3.0"
+    },
+    "scip_version": "10.0.2",
+    "parameters": {
+      "limits/gap": 0.0,
+      "limits/absgap": 0.0,
+      "parallel/maxnthreads": 1,
+      "lp/threads": 1,
+      "numerics/feastol": 1e-09,
+      "randomization/randomseedshift": 0,
+      "limits/time": 1200
+    },
+    "dtype": "float64",
+    "threads": 1,
+    "cpu_quota": "200000 100000"
+  },
+  "E_Q": 37268.18091769385,
+  "z_Q": 33924.09869969386,
+  "feasible": false,
+  "infeasible_ground_state": true,
+  "method": "SCIP_convex_hourly_patterns",
+  "pricing_certificates": [
+    {
+      "hour": 0,
+      "status": "optimal",
+      "seconds": 0.552993,
+      "gap": 0.0
+    },
+    {
+      "hour": 1,
+      "status": "optimal",
+      "seconds": 0.623479,
+      "gap": 0.0
+    },
+    {
+      "hour": 0,
+      "status": "optimal",
+      "seconds": 0.34124699999999997,
+      "gap": 0.0
+    },
+    {
+      "hour": 1,
+      "status": "optimal",
+      "seconds": 0.324325,
+      "gap": 0.0
+    },
+    {
+      "hour": 0,
+      "status": "optimal",
+      "seconds": 0.34879699999999997,
+      "gap": 0.0
+    },
+    {
+      "hour": 1,
+      "status": "optimal",
+      "seconds": 0.32614499999999996,
+      "gap": 0.0
+    },
+    {
+      "hour": 0,
+      "status": "optimal",
+      "seconds": 0.798507,
+      "gap": 0.0
+    },
+    {
+      "hour": 1,
+      "status": "optimal",
+      "seconds": 0.386096,
+      "gap": 0.0
+    }
+  ],
+  "master_certificates": [
+    {
+      "energy": 36796.24790098365,
+      "dual_bound": 36796.24790098365,
+      "gap": 0.0,
+      "unseen_hours": [
+        0,
+        1
+      ],
+      "seconds": 0.0008179999999999999
+    },
+    {
+      "energy": 36946.818166493846,
+      "dual_bound": 36946.818166493846,
+      "gap": 0.0,
+      "unseen_hours": [
+        0,
+        1
+      ],
+      "seconds": 0.0011669999999999999
+    },
+    {
+      "energy": 37040.22960466526,
+      "dual_bound": 37040.22960466526,
+      "gap": 0.0,
+      "unseen_hours": [
+        0,
+        1
+      ],
+      "seconds": 0.001638
+    },
+    {
+      "energy": 37268.18091769385,
+      "dual_bound": 37268.18091769385,
+      "gap": 0.0,
+      "unseen_hours": [],
+      "seconds": 0.002081
+    }
+  ],
+  "patterns_per_hour": [
+    4,
+    4
+  ],
+  "bits": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "incumbent_energy": 37268.18091769385,
+  "incumbent_cost": 33924.09869969386,
+  "incumbent_feasible": false,
+  "random_states": 10000,
+  "max_relative_error": 3.722501101384078e-12,
+  "seed": 20261102,
+  "identity_api": "QUBO.energy_batch_v1",
+  "expected_energy": 37268.18091811229,
+  "expected_feasible": false,
+  "validation_workers": 2
+}
