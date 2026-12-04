@@ -1,8 +1,8 @@
-"""Verify saved Task 4a results without new solver runs or tuning."""
+"""Verify saved Task 4 results without new solver runs or tuning."""
 import json
 import csv
 import statistics
-from pathlib import Path
+from itertools import product
 import numpy as np
 from src.loader import load_all
 from src.qubo import build_qubo
@@ -51,15 +51,48 @@ def audit_calibration():
     assert frozen['frozen'] and frozen['calibration_seeds']==[0,1,2]
 
 
+CELL_FIELDS = ('instance', 'B', 'penalty', 'lambda2_multiplier')
+RUN_FIELDS = (*CELL_FIELDS, 'solver', 'seed', 'pipeline')
+
+
+def record_key(row, fields):
+    return tuple(row[field] for field in fields)
+
+
+def expected_keys():
+    """Count overlapping smoke, timing and grid configurations only once."""
+    configs = [json.loads((ROOT/'experiments'/name).read_text())
+               for name in ('task4_smoke.json', 'task4_timing.json')]
+    for path in (OUT/'configs').glob('*.json'):
+        if not path.name.endswith('_preprocessing.json'):
+            configs.append(json.loads(path.read_text())['config'])
+    timings = json.loads((OUT/'exact_timings.json').read_text())
+    cells = {record_key(row, CELL_FIELDS) for row in timings}
+    assert len(cells) == 8
+    runs = set()
+    for config in configs:
+        for cell in product(config['instances'], config['B'], config['penalty_types'],
+                            config['lambda2_multipliers']):
+            cells.add(cell)
+            for solver in config.get('solvers', ['SA', 'SB']):
+                for seed, pipeline in product(config['seeds'][solver], config['pipelines']):
+                    runs.add((*cell, solver, seed, pipeline))
+    return cells, runs
+
+
 def main():
     audit_calibration()
     instances={i.name:i for i in load_all()}; rows=[json.loads(p.read_text()) for p in (OUT/'runs').glob('*.json')]
-    assert len(rows)==100
-    qubos={}; batches={}; paired={}
-    for r in rows:
-        key=(r['instance'],r['B'],r['penalty'],r['lambda1'],r['lambda2'])
-        if key not in qubos: qubos[key]=build_qubo(instances[r['instance']],24,r['B'],r['lambda1'],r['lambda2'],penalty=r['penalty'])
-        q=qubos[key]
+    expected_cells, expected_runs = expected_keys()
+    assert len(rows) == len(expected_runs)
+    assert {record_key(row, RUN_FIELDS) for row in rows} == expected_runs
+    batches={}; paired={}
+    previous = None
+    for r in sorted(rows, key=lambda row: record_key(row, CELL_FIELDS)):
+        key = record_key(r, ('instance', 'B', 'penalty', 'lambda1', 'lambda2'))
+        if previous != key:
+            q = build_qubo(instances[r['instance']], 24, r['B'], r['lambda1'], r['lambda2'], penalty=r['penalty'])
+            previous = key
         assert r['samples']==(100 if r['solver']=='SA' else 128)
         assert r['metadata']['dtype']==r['pipeline_metadata']['dtype']=='float64'
         assert r['metadata']['cpu_model'] and r['pipeline_metadata']['threads']==1
@@ -81,15 +114,17 @@ def main():
             assert np.isclose(min(q.energy(xs)),r['E_S'],rtol=1e-9,atol=1e-3)
             for field in ('best_energy_bits','best_feasible_bits'):
                 if r[field] is not None: assert np.any(np.all(xs==np.asarray(r[field]),axis=1))
-    assert len(batches)==50 and all(v=={'raw','+ED'} for v in batches.values())
+    assert len(batches)==len({key[:-1] for key in expected_runs}) and all(v=={'raw','+ED'} for v in batches.values())
     for pair in paired.values():
         raw,ed=pair['raw'],pair['+ED']
         assert ed['feasible_count']>=raw['feasible_count']
         if raw['z_S'] is not None: assert ed['z_S']<=raw['z_S']+1e-5
-    grounds=[json.loads(p.read_text()) for p in (OUT/'ground').glob('*.json')]; assert len(grounds)==16
-    for name,expected_count in [('runs.csv',100),('ground_states.csv',16)]:
+    grounds=[json.loads(p.read_text()) for p in (OUT/'ground').glob('*.json')]
+    assert len(grounds) == len(expected_cells)
+    assert {record_key(row, CELL_FIELDS) for row in grounds} == expected_cells
+    for name,expected_count in [('runs.csv',len(expected_runs)),('ground_states.csv',len(expected_cells))]:
         with (OUT/name).open(newline='') as stream:
-            assert len(list(csv.DictReader(stream)))==expected_count
+            assert sum(1 for _ in csv.DictReader(stream))==expected_count
     for r in grounds:
         if r['status']!='optimal':
             assert r['E_Q'] is None and r['z_Q'] is None; continue
@@ -99,6 +134,6 @@ def main():
         u,p,_=q.decode(r['bits']); assert q.is_feasible(u,p)==r['feasible']
         assert abs(q.true_cost(u,p)-r['z_Q'])<1e-6
     save(OUT/'artifact_audit.json',dict(status='passed',run_rows=len(rows),shared_batches=len(batches),ground_cells=len(grounds),selected_feasible_states_checked=sum(r['z_S'] is not None for r in rows),selected_energy_states_checked=sum(r['E_S'] is not None for r in rows)))
-    print('Artifact audit passed: 100 rows, 50 shared batches, 16 ground cells')
+    print(f'Artifact audit passed: {len(rows)} rows, {len(batches)} shared batches, {len(grounds)} ground cells')
 
 if __name__=='__main__': main()

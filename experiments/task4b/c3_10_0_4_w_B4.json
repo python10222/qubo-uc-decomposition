@@ -1,0 +1,35 @@
+{
+  "instances": [
+    "10_0_4_w"
+  ],
+  "B": [
+    4
+  ],
+  "penalty_types": [
+    "slack",
+    "unbalanced"
+  ],
+  "lambda2_multipliers": [
+    1,
+    8,
+    64,
+    512,
+    4096
+  ],
+  "lambda1": null,
+  "pipelines": [
+    "raw",
+    "+ED"
+  ],
+  "exact_limit": 1200,
+  "solvers": [
+    "SB"
+  ],
+  "seeds": {
+    "SB": [
+      0,
+      1,
+      2
+    ]
+  }
+}
