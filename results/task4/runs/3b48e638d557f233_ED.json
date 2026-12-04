@@ -1,0 +1,122 @@
+{
+  "instance": "10_0_2_w",
+  "N": 10,
+  "T": 24,
+  "B": 3,
+  "penalty": "unbalanced",
+  "lambda1": 8553.166668000005,
+  "lambda2": 467.724013866666,
+  "lambda2_multiplier": 64,
+  "n": 960,
+  "data_sha256": "ecc90e704cc0af09f83b43ccc1ebfa6f49f5ecb20392ee8d626748dbdfd33eee",
+  "solver": "SA",
+  "seed": 6,
+  "parameters": {
+    "num_reads": 100,
+    "num_sweeps": 1000,
+    "num_sweeps_per_beta": 1,
+    "beta_schedule_type": "geometric",
+    "beta_range": null,
+    "initial_states_generator": "random",
+    "randomize_order": false,
+    "proposal_acceptance_criteria": "Metropolis",
+    "seed": 6,
+    "resolved_info": {
+      "beta_range": [
+        4.720171558619309e-09,
+        0.10271037008552067
+      ],
+      "beta_schedule_type": "geometric",
+      "timing": {
+        "preprocessing_ns": 35813348,
+        "sampling_ns": 2226956712,
+        "postprocessing_ns": 1010977
+      }
+    }
+  },
+  "wall_seconds": 2.311915369002236,
+  "metadata": {
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "logical_cpu_count": 3,
+    "scip_threads": 1,
+    "python": "3.12.14",
+    "libraries": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pyscipopt": "6.3.0",
+      "torch": "2.15.0+cpu",
+      "dimod": "0.12.23",
+      "dwave-samplers": "1.8.0",
+      "simulated-bifurcation": "2.0.0"
+    },
+    "scip_version": "10.0.2",
+    "parameters": {
+      "limits/gap": 0.0,
+      "limits/absgap": 0.0,
+      "numerics/feastol": 1e-08,
+      "parallel/maxnthreads": 1,
+      "randomization/randomseedshift": 0
+    },
+    "dtype": "float64",
+    "threads": 1,
+    "omp_threads": "1",
+    "openblas_threads": "1",
+    "cpu_quota": "200000 100000"
+  },
+  "z_S": null,
+  "E_S": null,
+  "best_feasible_bits": null,
+  "best_energy_bits": null,
+  "feasible_count": 0,
+  "samples": 100,
+  "feasibility_rate": 0.0,
+  "pipeline_seconds": 0.10941874900163384,
+  "pipeline_metadata": {
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "logical_cpu_count": 3,
+    "scip_threads": 1,
+    "python": "3.12.14",
+    "libraries": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pyscipopt": "6.3.0",
+      "torch": "2.15.0+cpu",
+      "dimod": "0.12.23",
+      "dwave-samplers": "1.8.0",
+      "simulated-bifurcation": "2.0.0"
+    },
+    "scip_version": "10.0.2",
+    "parameters": {
+      "limits/gap": 0.0,
+      "limits/absgap": 0.0,
+      "numerics/feastol": 1e-08,
+      "parallel/maxnthreads": 1,
+      "randomization/randomseedshift": 0
+    },
+    "dtype": "float64",
+    "threads": 1,
+    "omp_threads": "1",
+    "openblas_threads": "1",
+    "cpu_quota": "200000 100000"
+  },
+  "dispatch_solves": 0,
+  "dispatch_cache_hits": 0,
+  "z_cont": 1278409.9524441771,
+  "z_disc": 1283065.7703587548,
+  "z_Q": 1286038.3300858159,
+  "E_Q": 1275767.4925568248,
+  "G_disc": 4655.817914577667,
+  "G_pen": 2972.559727061074,
+  "G_solv": null,
+  "combined_gap": null,
+  "energy_gap": null,
+  "infeasible_ground_state": false,
+  "no_feasible_sample": true,
+  "sample_below_z_disc": false,
+  "infeasibility_certificate": false,
+  "certificate_cross_checked": false,
+  "pipeline": "+ED",
+  "config_id": "c68283bf7fd4d608",
+  "sample_archive": "results/task4/samples/3b48e638d557f233.npz",
+  "total_seconds": 2.4213341180038697
+}
