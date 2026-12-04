@@ -3151,7 +3151,7 @@
   "E_Q": 1894407.6548126296,
   "G_disc": 1413.37872921722,
   "G_pen": null,
-  "G_solv": 115495.56692343485,
+  "G_solv": null,
   "combined_gap": 114346.71541492827,
   "energy_gap": 115116.57462262153,
   "infeasible_ground_state": true,

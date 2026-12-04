@@ -44,6 +44,14 @@ def test_unknown_infeasible_and_unbalanced_gaps():
     assert not r['infeasibility_certificate'] and r['G_pen']==1
 
 
+def test_infeasible_ground_with_feasible_sample():
+    ground = dict(status='optimal', gap=0, z_Q=80, E_Q=95, infeasible_ground_state=True)
+    row = decompose(90, 100, ground, 110, 115, .2)
+    assert row['G_pen'] is None and row['G_solv'] is None
+    assert row['z_S'] == 110 and row['combined_gap'] == 10
+    assert row['energy_gap'] == 20
+
+
 def test_dispatch_preserves_commitment_and_caches():
     from src.solvers import ExactDispatch,evaluate_pipeline
     q=build_qubo(small(),2,2,1e5,1e4); bits=np.zeros(q.num_variables,dtype=np.int8)

@@ -106,7 +106,7 @@ Raw selects the lowest true cost among physically feasible returned samples. +ED
 
 E_S is the minimum energy among each pipeline’s output states, independently of the state attaining z_S. If every +ED commitment is infeasible it has no output state, so E_S is also blank. The sample-below-z_disc flag examines the shared original batch. Only slack gives an infeasibility certificate; unbalanced penalties can put feasible energies below z_disc. Certificates are cross-checked against exact grounds when available; absence of a certificate proves nothing.
 
-Undefined G_pen uses JSON null / blank CSV cells (NaN semantics). For a feasible slack ground state G_pen is exactly zero. G_solv is the defined true-cost difference z_S−z_Q when those costs exist; it may be negative for unbalanced penalties. If the ground is physically infeasible, G_pen is undefined and the three-term attribution is not interpreted as a valid physical decomposition. The sum is asserted whenever all three terms are defined. z_S−z_disc and E_S−E_Q remain available independently when their endpoints exist.
+An infeasible ground state leaves G_pen and G_solv undefined (None in code, null in JSON, empty in CSV). For a feasible slack ground state G_pen is exactly zero. When the ground state and solver sample are feasible, G_solv is z_S−z_Q and may be negative for unbalanced penalties. The sum is asserted whenever all three terms are defined. z_S−z_disc and E_S−E_Q remain available independently when their endpoints exist.
 
 The table reports every seed separately for 10_0_1_w, B={3,4}, both penalties and multipliers {8,512}. Feasibility rates count all 100 SA reads or 128 SB agents, including +ED failures. True/False flags are copied from the saved per-run results. A dash means undefined, not zero; no_feasible_sample=True leaves z_S and G_solv undefined. The two pipelines reuse each batch and are reported separately.
 
@@ -114,15 +114,15 @@ Across all 50 batches including the 20-unit timing run, raw had no feasible samp
 
 | B | Penalty | Mult | Solver | Pipeline | Seed | G_disc | G_pen | G_solv | z_S−z_disc | E_S−E_Q | Feasibility rate | infeasible_ground_state | no_feasible_sample |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3 | slack | 8 | SA | +ED | 0 | 3181.6 | — | 107312 | 104931 | 106517 | 0.04 | True | False |
-| 3 | slack | 8 | SA | +ED | 1 | 3181.6 | — | 108977 | 106596 | 108183 | 0.09 | True | False |
-| 3 | slack | 8 | SA | +ED | 2 | 3181.6 | — | 115487 | 113106 | 114692 | 0.07 | True | False |
+| 3 | slack | 8 | SA | +ED | 0 | 3181.6 | — | — | 104931 | 106517 | 0.04 | True | False |
+| 3 | slack | 8 | SA | +ED | 1 | 3181.6 | — | — | 106596 | 108183 | 0.09 | True | False |
+| 3 | slack | 8 | SA | +ED | 2 | 3181.6 | — | — | 113106 | 114692 | 0.07 | True | False |
 | 3 | slack | 8 | SA | raw | 0 | 3181.6 | — | — | — | 442541 | 0 | True | True |
 | 3 | slack | 8 | SA | raw | 1 | 3181.6 | — | — | — | 454922 | 0 | True | True |
 | 3 | slack | 8 | SA | raw | 2 | 3181.6 | — | — | — | 464133 | 0 | True | True |
-| 3 | slack | 8 | SB | +ED | 0 | 3181.6 | — | 111037 | 108656 | 110243 | 0.117188 | True | False |
-| 3 | slack | 8 | SB | +ED | 1 | 3181.6 | — | 111244 | 108863 | 110449 | 0.117188 | True | False |
-| 3 | slack | 8 | SB | +ED | 2 | 3181.6 | — | 108587 | 106206 | 107793 | 0.109375 | True | False |
+| 3 | slack | 8 | SB | +ED | 0 | 3181.6 | — | — | 108656 | 110243 | 0.117188 | True | False |
+| 3 | slack | 8 | SB | +ED | 1 | 3181.6 | — | — | 108863 | 110449 | 0.117188 | True | False |
+| 3 | slack | 8 | SB | +ED | 2 | 3181.6 | — | — | 106206 | 107793 | 0.109375 | True | False |
 | 3 | slack | 8 | SB | raw | 0 | 3181.6 | — | — | — | 3.16826e+07 | 0 | True | True |
 | 3 | slack | 8 | SB | raw | 1 | 3181.6 | — | — | — | 3.18673e+07 | 0 | True | True |
 | 3 | slack | 8 | SB | raw | 2 | 3181.6 | — | — | — | 3.16783e+07 | 0 | True | True |
@@ -138,15 +138,15 @@ Across all 50 batches including the 20-unit timing run, raw had no feasible samp
 | 3 | slack | 512 | SB | raw | 0 | 3181.6 | 0 | — | — | 2.00561e+09 | 0 | False | True |
 | 3 | slack | 512 | SB | raw | 1 | 3181.6 | 0 | — | — | 2.04145e+09 | 0 | False | True |
 | 3 | slack | 512 | SB | raw | 2 | 3181.6 | 0 | — | — | 1.95183e+09 | 0 | False | True |
-| 3 | unbalanced | 8 | SA | +ED | 0 | 3181.6 | — | 95612.7 | 94366.7 | 94445.8 | 0.01 | True | False |
-| 3 | unbalanced | 8 | SA | +ED | 1 | 3181.6 | — | 106106 | 104860 | 106638 | 0.01 | True | False |
+| 3 | unbalanced | 8 | SA | +ED | 0 | 3181.6 | — | — | 94366.7 | 94445.8 | 0.01 | True | False |
+| 3 | unbalanced | 8 | SA | +ED | 1 | 3181.6 | — | — | 104860 | 106638 | 0.01 | True | False |
 | 3 | unbalanced | 8 | SA | +ED | 2 | 3181.6 | — | — | — | — | 0 | True | True |
 | 3 | unbalanced | 8 | SA | raw | 0 | 3181.6 | — | — | — | 326756 | 0 | True | True |
 | 3 | unbalanced | 8 | SA | raw | 1 | 3181.6 | — | — | — | 347971 | 0 | True | True |
 | 3 | unbalanced | 8 | SA | raw | 2 | 3181.6 | — | — | — | 361888 | 0 | True | True |
 | 3 | unbalanced | 8 | SB | +ED | 0 | 3181.6 | — | — | — | — | 0 | True | True |
 | 3 | unbalanced | 8 | SB | +ED | 1 | 3181.6 | — | — | — | — | 0 | True | True |
-| 3 | unbalanced | 8 | SB | +ED | 2 | 3181.6 | — | 113354 | 112108 | 111963 | 0.0078125 | True | False |
+| 3 | unbalanced | 8 | SB | +ED | 2 | 3181.6 | — | — | 112108 | 111963 | 0.0078125 | True | False |
 | 3 | unbalanced | 8 | SB | raw | 0 | 3181.6 | — | — | — | 5.30112e+06 | 0 | True | True |
 | 3 | unbalanced | 8 | SB | raw | 1 | 3181.6 | — | — | — | 5.4666e+06 | 0 | True | True |
 | 3 | unbalanced | 8 | SB | raw | 2 | 3181.6 | — | — | — | 5.33111e+06 | 0 | True | True |
@@ -162,15 +162,15 @@ Across all 50 batches including the 20-unit timing run, raw had no feasible samp
 | 3 | unbalanced | 512 | SB | raw | 0 | 3181.6 | 10029.2 | — | — | 3.1644e+08 | 0 | False | True |
 | 3 | unbalanced | 512 | SB | raw | 1 | 3181.6 | 10029.2 | — | — | 3.07209e+08 | 0 | False | True |
 | 3 | unbalanced | 512 | SB | raw | 2 | 3181.6 | 10029.2 | — | — | 3.20796e+08 | 0 | False | True |
-| 4 | slack | 8 | SA | +ED | 0 | 1413.38 | — | 106510 | 105361 | 106131 | 0.06 | True | False |
-| 4 | slack | 8 | SA | +ED | 1 | 1413.38 | — | 112829 | 111680 | 112450 | 0.02 | True | False |
-| 4 | slack | 8 | SA | +ED | 2 | 1413.38 | — | 110047 | 108898 | 109668 | 0.02 | True | False |
+| 4 | slack | 8 | SA | +ED | 0 | 1413.38 | — | — | 105361 | 106131 | 0.06 | True | False |
+| 4 | slack | 8 | SA | +ED | 1 | 1413.38 | — | — | 111680 | 112450 | 0.02 | True | False |
+| 4 | slack | 8 | SA | +ED | 2 | 1413.38 | — | — | 108898 | 109668 | 0.02 | True | False |
 | 4 | slack | 8 | SA | raw | 0 | 1413.38 | — | — | — | 563402 | 0 | True | True |
 | 4 | slack | 8 | SA | raw | 1 | 1413.38 | — | — | — | 551324 | 0 | True | True |
 | 4 | slack | 8 | SA | raw | 2 | 1413.38 | — | — | — | 542109 | 0 | True | True |
-| 4 | slack | 8 | SB | +ED | 0 | 1413.38 | — | 114758 | 113609 | 114379 | 0.195312 | True | False |
-| 4 | slack | 8 | SB | +ED | 1 | 1413.38 | — | 120104 | 118955 | 119725 | 0.117188 | True | False |
-| 4 | slack | 8 | SB | +ED | 2 | 1413.38 | — | 115496 | 114347 | 115117 | 0.179688 | True | False |
+| 4 | slack | 8 | SB | +ED | 0 | 1413.38 | — | — | 113609 | 114379 | 0.195312 | True | False |
+| 4 | slack | 8 | SB | +ED | 1 | 1413.38 | — | — | 118955 | 119725 | 0.117188 | True | False |
+| 4 | slack | 8 | SB | +ED | 2 | 1413.38 | — | — | 114347 | 115117 | 0.179688 | True | False |
 | 4 | slack | 8 | SB | raw | 0 | 1413.38 | — | — | — | 8.21847e+07 | 0 | True | True |
 | 4 | slack | 8 | SB | raw | 1 | 1413.38 | — | — | — | 8.44842e+07 | 0 | True | True |
 | 4 | slack | 8 | SB | raw | 2 | 1413.38 | — | — | — | 8.61599e+07 | 0 | True | True |
@@ -186,15 +186,15 @@ Across all 50 batches including the 20-unit timing run, raw had no feasible samp
 | 4 | slack | 512 | SB | raw | 0 | 1413.38 | 0 | — | — | 5.17734e+09 | 0 | False | True |
 | 4 | slack | 512 | SB | raw | 1 | 1413.38 | 0 | — | — | 5.35632e+09 | 0 | False | True |
 | 4 | slack | 512 | SB | raw | 2 | 1413.38 | 0 | — | — | 5.27891e+09 | 0 | False | True |
-| 4 | unbalanced | 8 | SA | +ED | 0 | 1413.38 | — | 104347 | 104465 | 105545 | 0.01 | True | False |
+| 4 | unbalanced | 8 | SA | +ED | 0 | 1413.38 | — | — | 104465 | 105545 | 0.01 | True | False |
 | 4 | unbalanced | 8 | SA | +ED | 1 | 1413.38 | — | — | — | — | 0 | True | True |
 | 4 | unbalanced | 8 | SA | +ED | 2 | 1413.38 | — | — | — | — | 0 | True | True |
 | 4 | unbalanced | 8 | SA | raw | 0 | 1413.38 | — | — | — | 450570 | 0 | True | True |
 | 4 | unbalanced | 8 | SA | raw | 1 | 1413.38 | — | — | — | 464792 | 0 | True | True |
 | 4 | unbalanced | 8 | SA | raw | 2 | 1413.38 | — | — | — | 469317 | 0 | True | True |
 | 4 | unbalanced | 8 | SB | +ED | 0 | 1413.38 | — | — | — | — | 0 | True | True |
-| 4 | unbalanced | 8 | SB | +ED | 1 | 1413.38 | — | 119665 | 119782 | 120826 | 0.0078125 | True | False |
-| 4 | unbalanced | 8 | SB | +ED | 2 | 1413.38 | — | 115629 | 115746 | 117364 | 0.0078125 | True | False |
+| 4 | unbalanced | 8 | SB | +ED | 1 | 1413.38 | — | — | 119782 | 120826 | 0.0078125 | True | False |
+| 4 | unbalanced | 8 | SB | +ED | 2 | 1413.38 | — | — | 115746 | 117364 | 0.0078125 | True | False |
 | 4 | unbalanced | 8 | SB | raw | 0 | 1413.38 | — | — | — | 1.57101e+07 | 0 | True | True |
 | 4 | unbalanced | 8 | SB | raw | 1 | 1413.38 | — | — | — | 1.60211e+07 | 0 | True | True |
 | 4 | unbalanced | 8 | SB | raw | 2 | 1413.38 | — | — | — | 1.62011e+07 | 0 | True | True |
@@ -210,6 +210,8 @@ Across all 50 batches including the 20-unit timing run, raw had no feasible samp
 | 4 | unbalanced | 512 | SB | raw | 0 | 1413.38 | 6122.56 | — | — | 9.97011e+08 | 0 | False | True |
 | 4 | unbalanced | 512 | SB | raw | 1 | 1413.38 | 6122.56 | — | — | 9.44198e+08 | 0 | False | True |
 | 4 | unbalanced | 512 | SB | raw | 2 | 1413.38 | 6122.56 | — | — | 9.66629e+08 | 0 | False | True |
+
+Corrected after independent audit (4 Dec 2026): G_solv is undefined when the ground state is infeasible.
 
 ## Per-run times by instance size and B
 

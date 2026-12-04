@@ -69,6 +69,8 @@ def main():
             assert abs(q.true_cost(u,p)-r['z_S'])<1e-6
             assert abs(r['combined_gap']-(r['z_S']-r['z_disc']))<1e-6
         if r['best_energy_bits'] is not None: assert abs(q.energy(r['best_energy_bits'])-r['E_S'])<1e-6
+        if r['infeasible_ground_state']:
+            assert r['G_pen'] is None and r['G_solv'] is None
         if r['G_pen'] is not None and r['G_solv'] is not None:
             assert abs(r['G_disc']+r['G_pen']+r['G_solv']-(r['z_S']-r['z_cont']))<1e-4
         if r['energy_gap'] is not None: assert abs(r['energy_gap']-(r['E_S']-r['E_Q']))<1e-6
