@@ -128,7 +128,7 @@ def test_horizon_zero_slack_and_input_validation(instances):
     on, p, s = q.decode(bits)
     assert q.is_feasible(on, p) and s[0] == 0
     for kwargs in ({'T': 0}, {'B': 0}, {'lambda1': -1}, {'lambda2': float('nan')},
-                   {'encoding': 'log'}, {'penalty': 'unbalanced'}):
+                   {'encoding': 'log'}, {'penalty': 'unknown'}):
         args = dict(instance=x, T=1, B=2, lambda1=1., lambda2=1.)
         args.update(kwargs)
         with pytest.raises(ValueError):

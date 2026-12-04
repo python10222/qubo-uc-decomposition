@@ -1,0 +1,1412 @@
+{
+  "heuristic_seconds": 459961.03564604075,
+  "exact_attempt_seconds": 43332.89332274995,
+  "exact_cap_seconds": 600000,
+  "certified_completion_seconds": null,
+  "cells": 500,
+  "SA_batches": 5000,
+  "SB_batches": 1500,
+  "pipeline_rows": 13000,
+  "details": [
+    {
+      "instance": "10_0_1_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 195.13931186868734
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 715.4786108050389
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 138.77869491593057
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 399.9070344004509
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 310.122169717765
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 1166.0220634884597
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 229.71096770748835
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 714.2537043230225
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 482.6414111166666
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 1745.175381982499
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 376.2273911599551
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1146.099277210138
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 755.3779669812243
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 2497.1226120468905
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 620.050107255554
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1734.2035492431307
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1211.7761212758844
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 3499.3833460442975
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1044.6233999587314
+    },
+    {
+      "instance": "10_0_1_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 2556.086112784666
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 199.49429292857445
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 740.0599757039228
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 138.77869491593057
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 399.9070344004509
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 315.65542151534044
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 1197.1978285804373
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 229.71096770748835
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 714.2537043230225
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 490.4445668353768
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 1789.1688074000458
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 376.2273911599551
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1146.099277210138
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 764.515341035258
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 2548.6946764923205
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 620.050107255554
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1734.2035492431307
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1222.750211479844
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 3561.365786665206
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1044.6233999587314
+    },
+    {
+      "instance": "10_0_2_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 2556.086112784666
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 195.85551565041942
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 719.5447474912658
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 138.77869491593057
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 399.9070344004509
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 310.122169717765
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 1166.0220634884597
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 229.71096770748835
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 714.2537043230225
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 484.13157704962526
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 1753.508604117055
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 376.2273911599551
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1146.099277210138
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 757.9944211193261
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 2511.795972675553
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 620.050107255554
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1734.2035492431307
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1214.7737806526502
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 3516.222032109499
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1044.6233999587314
+    },
+    {
+      "instance": "10_0_3_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 2556.086112784666
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 195.61293049854245
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 718.188001597475
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 138.77869491593057
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 399.9070344004509
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 310.122169717765
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 1166.0220634884597
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 229.71096770748835
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 714.2537043230225
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 482.6414111166666
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 1745.175381982499
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 376.2273911599551
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1146.099277210138
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 756.2501183605915
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 2502.0082642629177
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 620.050107255554
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1734.2035492431307
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1214.277058674997
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 3513.412166936011
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1044.6233999587314
+    },
+    {
+      "instance": "10_0_4_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 2556.086112784666
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 194.66569323883223
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 712.7746880061294
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 138.77869491593057
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 399.9070344004509
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 308.6089004370085
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 1157.440731147633
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 229.71096770748835
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 714.2537043230225
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 482.27753338885105
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 1743.095493944814
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 376.2273911599551
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1146.099277210138
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 755.3779669812243
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 2497.1226120468905
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 620.050107255554
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1734.2035492431307
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1211.7761212758844
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 3499.3833460442975
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1044.6233999587314
+    },
+    {
+      "instance": "10_0_5_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 2556.086112784666
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 625.2577125820999
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 2350.4136746343956
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 498.95367728125433
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1662.1848816292966
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 897.8727915496842
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 3931.796027525539
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 714.6868363170523
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 2931.766839806368
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1238.4449270901214
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 5979.688429125865
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 992.1641283503978
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 4633.757858658519
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1646.4937262090177
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 8584.972640409209
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1332.1439334924025
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 6865.697839860037
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 2125.352816350005
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 11952.545625030005
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1736.1430119652894
+    },
+    {
+      "instance": "20_0_1_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 9822.666586759493
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 620.207329921192
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 2322.7150244709505
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 498.95367728125433
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1662.1848816292966
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 889.5380719885379
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 3886.1555703599897
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 714.6868363170523
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 2931.766839806368
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1224.5706683084575
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 5903.760771570392
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 992.1641283503978
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 4633.757858658519
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1628.3568174078955
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 8485.639023927743
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1332.1439334924025
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 6865.697839860037
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 2103.4106506760727
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 11832.318295027635
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1736.1430119652894
+    },
+    {
+      "instance": "20_0_2_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 9822.666586759493
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 626.6489500698217
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 2357.998373880254
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 498.95367728125433
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1662.1848816292966
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 900.261400204403
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 3944.8884814503635
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 714.6868363170523
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 2931.766839806368
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1241.3671610825966
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 5995.740056695329
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 992.1641283503978
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 4633.757858658519
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1649.0919733892838
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 8599.215480355511
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1332.1439334924025
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 6865.697839860037
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 2126.350187517002
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 11958.027218055922
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1736.1430119652894
+    },
+    {
+      "instance": "20_0_3_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 9822.666586759493
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 631.7501541914684
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 2385.920851519767
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 498.95367728125433
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1662.1848816292966
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 903.2662190705782
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 3961.2867509227
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 714.6868363170523
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 2931.766839806368
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1242.1040722633077
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 5999.756597150619
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 992.1641283503978
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 4633.757858658519
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1649.962290904434
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 8603.966000521285
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1332.1439334924025
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 6865.697839860037
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 2128.3576352161804
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 11968.994764383264
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1736.1430119652894
+    },
+    {
+      "instance": "20_0_4_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 9822.666586759493
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 620.207329921192
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 2,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 2322.7150244709505
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 498.95367728125433
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 2,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 1662.1848816292966
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 889.5380719885379
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 3,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 3886.1555703599897
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 714.6868363170523
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 3,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 2931.766839806368
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1224.5706683084575
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 4,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 5903.760771570392
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 992.1641283503978
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 4,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 4633.757858658519
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 1629.2207822404534
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 5,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 8490.354661889449
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1332.1439334924025
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 5,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 6865.697839860037
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SA",
+      "seconds": 2103.4106506760727
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 6,
+      "penalty": "slack",
+      "solver": "SB",
+      "seconds": 11832.318295027635
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SA",
+      "seconds": 1736.1430119652894
+    },
+    {
+      "instance": "20_0_5_w",
+      "B": 6,
+      "penalty": "unbalanced",
+      "solver": "SB",
+      "seconds": 9822.666586759493
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+[
+  {
+    "solver": "SA",
+    "candidate": "sweeps1000",
+    "settings": {
+      "num_reads": 100,
+      "num_sweeps": 1000,
+      "num_sweeps_per_beta": 1,
+      "beta_schedule_type": "geometric",
+      "beta_range": null,
+      "initial_states_generator": "random",
+      "randomize_order": false,
+      "proposal_acceptance_criteria": "Metropolis"
+    },
+    "median_best_energy": 2857033.7223283807,
+    "seed_seconds": [
+      6.591794786000719,
+      6.6541005789995324,
+      7.697820180000235
+    ],
+    "projection_ratio": 6.062593901002964,
+    "projected_seconds": 46.668757674286965,
+    "eligible": true
+  },
+  {
+    "solver": "SA",
+    "candidate": "sweeps10000",
+    "settings": {
+      "num_reads": 100,
+      "num_sweeps": 10000,
+      "num_sweeps_per_beta": 1,
+      "beta_schedule_type": "geometric",
+      "beta_range": null,
+      "initial_states_generator": "random",
+      "randomize_order": false,
+      "proposal_acceptance_criteria": "Metropolis"
+    },
+    "median_best_energy": 2776877.579998378,
+    "seed_seconds": [
+      65.28486660700037,
+      61.39292774900059,
+      61.61591185799989
+    ],
+    "projection_ratio": 6.062593901002964,
+    "projected_seconds": 395.7956341193925,
+    "eligible": false
+  },
+  {
+    "solver": "SB",
+    "candidate": "ballistic_False",
+    "settings": {
+      "agents": 128,
+      "max_steps": 10000,
+      "mode": "ballistic",
+      "heated": false,
+      "early_stopping": true,
+      "sampling_period": 50,
+      "convergence_threshold": 50,
+      "timeout": null,
+      "best_only": false,
+      "verbose": false
+    },
+    "median_best_energy": 7911897273.737298,
+    "seed_seconds": [
+      82.74460722499953,
+      81.9428065459997,
+      87.52442918500037
+    ],
+    "projection_ratio": 6.138803894177555,
+    "projected_seconds": 537.295306716548,
+    "eligible": true
+  },
+  {
+    "solver": "SB",
+    "candidate": "ballistic_True",
+    "settings": {
+      "agents": 128,
+      "max_steps": 10000,
+      "mode": "ballistic",
+      "heated": true,
+      "early_stopping": true,
+      "sampling_period": 50,
+      "convergence_threshold": 50,
+      "timeout": null,
+      "best_only": false,
+      "verbose": false
+    },
+    "median_best_energy": 667417934.0898467,
+    "seed_seconds": [
+      85.65072300999964,
+      92.79846773999998,
+      91.42892609299997
+    ],
+    "projection_ratio": 6.138803894177555,
+    "projected_seconds": 569.6715951360221,
+    "eligible": true
+  },
+  {
+    "solver": "SB",
+    "candidate": "discrete_False",
+    "settings": {
+      "agents": 128,
+      "max_steps": 10000,
+      "mode": "discrete",
+      "heated": false,
+      "early_stopping": true,
+      "sampling_period": 50,
+      "convergence_threshold": 50,
+      "timeout": null,
+      "best_only": false,
+      "verbose": false
+    },
+    "median_best_energy": 4962757.247788604,
+    "seed_seconds": [
+      85.23003705299925,
+      104.9888604910002,
+      113.25620574999994
+    ],
+    "projection_ratio": 6.138803894177555,
+    "projected_seconds": 695.257636897874,
+    "eligible": false
+  },
+  {
+    "solver": "SB",
+    "candidate": "discrete_True",
+    "settings": {
+      "agents": 128,
+      "max_steps": 10000,
+      "mode": "discrete",
+      "heated": true,
+      "early_stopping": true,
+      "sampling_period": 50,
+      "convergence_threshold": 50,
+      "timeout": null,
+      "best_only": false,
+      "verbose": false
+    },
+    "median_best_energy": 373613373.51159906,
+    "seed_seconds": [
+      131.62813209500018,
+      115.98814662800032,
+      88.30061339199983
+    ],
+    "projection_ratio": 6.138803894177555,
+    "projected_seconds": 808.0392898881048,
+    "eligible": false
+  }
+]

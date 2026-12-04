@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "run_rows": 100,
+  "shared_batches": 50,
+  "ground_cells": 16,
+  "selected_feasible_states_checked": 25,
+  "selected_energy_states_checked": 75
+}
