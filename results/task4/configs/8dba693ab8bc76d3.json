@@ -1,0 +1,104 @@
+{
+  "config": {
+    "instances": [
+      "10_0_3_w"
+    ],
+    "B": [
+      3
+    ],
+    "penalty_types": [
+      "slack",
+      "unbalanced"
+    ],
+    "lambda2_multipliers": [
+      1,
+      8,
+      64,
+      512,
+      4096
+    ],
+    "lambda1": null,
+    "pipelines": [
+      "raw",
+      "+ED"
+    ],
+    "exact_limit": 1200,
+    "solvers": [
+      "SA"
+    ],
+    "seeds": {
+      "SA": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  "solver_config": {
+    "settings": {
+      "SA": {
+        "num_reads": 100,
+        "num_sweeps": 1000,
+        "num_sweeps_per_beta": 1,
+        "beta_schedule_type": "geometric",
+        "beta_range": null,
+        "initial_states_generator": "random",
+        "randomize_order": false,
+        "proposal_acceptance_criteria": "Metropolis"
+      },
+      "SB": {
+        "agents": 128,
+        "max_steps": 10000,
+        "mode": "ballistic",
+        "heated": true,
+        "early_stopping": true,
+        "sampling_period": 50,
+        "convergence_threshold": 50,
+        "timeout": null,
+        "best_only": false,
+        "verbose": false
+      }
+    },
+    "seeds": {
+      "SA": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "SB": [
+        0,
+        1,
+        2
+      ]
+    },
+    "calibration_seeds": [
+      0,
+      1,
+      2
+    ],
+    "calibration_problem": {
+      "instance": "10_0_1_w",
+      "B": 4,
+      "penalty": "slack",
+      "lambda1": 7048.039499999977,
+      "lambda2": 1133.1995694545453,
+      "lambda2_multiplier": 64
+    },
+    "projection": "max seed time * (Q nnz ratio for SA; n^2 ratio for SB)",
+    "frozen": true
+  }
+}

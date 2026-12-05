@@ -1,0 +1,4576 @@
+{
+  "file": "10_0_4_w.json.gz",
+  "sha256": "287eb64692a84dbcd00de64fc2c6e3c2e39273d2a1ec1579e7c638e84c59631c",
+  "data_format_version": "0.3",
+  "q_mw": 1.0,
+  "dropped_fields": [
+    {
+      "field": "Reserves",
+      "reason": "reserves/network/other constraints outside model scope",
+      "value": {
+        "r1": {
+          "Type": "Spinning",
+          "Amount (MW)": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "field": "Generators.g0.Bus",
+      "reason": "outside simplified UC scope",
+      "value": "b1"
+    },
+    {
+      "field": "Generators.g0.Initial power (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 92.927653
+    },
+    {
+      "field": "Generators.g0.Minimum uptime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 1
+    },
+    {
+      "field": "Generators.g0.Minimum downtime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 1
+    },
+    {
+      "field": "Generators.g0.Reserve eligibility",
+      "reason": "outside simplified UC scope",
+      "value": [
+        "r1"
+      ]
+    },
+    {
+      "field": "Generators.g0.Startup delays (h)",
+      "reason": "outside simplified UC scope",
+      "value": [
+        1
+      ]
+    },
+    {
+      "field": "Generators.g0.Ramp up limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 30.934957
+    },
+    {
+      "field": "Generators.g0.Ramp down limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 31.125036
+    },
+    {
+      "field": "Generators.g1.Bus",
+      "reason": "outside simplified UC scope",
+      "value": "b1"
+    },
+    {
+      "field": "Generators.g1.Initial power (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 84.265041
+    },
+    {
+      "field": "Generators.g1.Minimum uptime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 1
+    },
+    {
+      "field": "Generators.g1.Minimum downtime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 1
+    },
+    {
+      "field": "Generators.g1.Reserve eligibility",
+      "reason": "outside simplified UC scope",
+      "value": [
+        "r1"
+      ]
+    },
+    {
+      "field": "Generators.g1.Startup delays (h)",
+      "reason": "outside simplified UC scope",
+      "value": [
+        1
+      ]
+    },
+    {
+      "field": "Generators.g1.Ramp up limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 25.035609
+    },
+    {
+      "field": "Generators.g1.Ramp down limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 21.089678
+    },
+    {
+      "field": "Generators.g2.Bus",
+      "reason": "outside simplified UC scope",
+      "value": "b1"
+    },
+    {
+      "field": "Generators.g2.Initial power (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 46.429534
+    },
+    {
+      "field": "Generators.g2.Minimum uptime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 1
+    },
+    {
+      "field": "Generators.g2.Minimum downtime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 1
+    },
+    {
+      "field": "Generators.g2.Reserve eligibility",
+      "reason": "outside simplified UC scope",
+      "value": [
+        "r1"
+      ]
+    },
+    {
+      "field": "Generators.g2.Startup delays (h)",
+      "reason": "outside simplified UC scope",
+      "value": [
+        1
+      ]
+    },
+    {
+      "field": "Generators.g2.Ramp up limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 36.951048
+    },
+    {
+      "field": "Generators.g2.Ramp down limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 35.830045
+    },
+    {
+      "field": "Generators.g3.Bus",
+      "reason": "outside simplified UC scope",
+      "value": "b1"
+    },
+    {
+      "field": "Generators.g3.Initial power (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 64.948309
+    },
+    {
+      "field": "Generators.g3.Minimum uptime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 1
+    },
+    {
+      "field": "Generators.g3.Minimum downtime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 1
+    },
+    {
+      "field": "Generators.g3.Reserve eligibility",
+      "reason": "outside simplified UC scope",
+      "value": [
+        "r1"
+      ]
+    },
+    {
+      "field": "Generators.g3.Startup delays (h)",
+      "reason": "outside simplified UC scope",
+      "value": [
+        1
+      ]
+    },
+    {
+      "field": "Generators.g3.Ramp up limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 39.02865
+    },
+    {
+      "field": "Generators.g3.Ramp down limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 30.579086
+    },
+    {
+      "field": "Generators.g4.Bus",
+      "reason": "outside simplified UC scope",
+      "value": "b1"
+    },
+    {
+      "field": "Generators.g4.Initial power (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 90.798849
+    },
+    {
+      "field": "Generators.g4.Minimum uptime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 1
+    },
+    {
+      "field": "Generators.g4.Minimum downtime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 1
+    },
+    {
+      "field": "Generators.g4.Reserve eligibility",
+      "reason": "outside simplified UC scope",
+      "value": [
+        "r1"
+      ]
+    },
+    {
+      "field": "Generators.g4.Startup delays (h)",
+      "reason": "outside simplified UC scope",
+      "value": [
+        1
+      ]
+    },
+    {
+      "field": "Generators.g4.Ramp up limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 24.372953
+    },
+    {
+      "field": "Generators.g4.Ramp down limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 20.922233
+    },
+    {
+      "field": "Generators.g5.Bus",
+      "reason": "outside simplified UC scope",
+      "value": "b1"
+    },
+    {
+      "field": "Generators.g5.Initial power (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 70.97645
+    },
+    {
+      "field": "Generators.g5.Minimum uptime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 7
+    },
+    {
+      "field": "Generators.g5.Minimum downtime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 8
+    },
+    {
+      "field": "Generators.g5.Reserve eligibility",
+      "reason": "outside simplified UC scope",
+      "value": [
+        "r1"
+      ]
+    },
+    {
+      "field": "Generators.g5.Startup delays (h)",
+      "reason": "outside simplified UC scope",
+      "value": [
+        8
+      ]
+    },
+    {
+      "field": "Generators.g5.Ramp up limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 66.498944
+    },
+    {
+      "field": "Generators.g5.Ramp down limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 55.372989
+    },
+    {
+      "field": "Generators.g6.Bus",
+      "reason": "outside simplified UC scope",
+      "value": "b1"
+    },
+    {
+      "field": "Generators.g6.Initial power (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 0.0
+    },
+    {
+      "field": "Generators.g6.Minimum uptime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 8
+    },
+    {
+      "field": "Generators.g6.Minimum downtime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 7
+    },
+    {
+      "field": "Generators.g6.Reserve eligibility",
+      "reason": "outside simplified UC scope",
+      "value": [
+        "r1"
+      ]
+    },
+    {
+      "field": "Generators.g6.Startup delays (h)",
+      "reason": "outside simplified UC scope",
+      "value": [
+        7
+      ]
+    },
+    {
+      "field": "Generators.g6.Ramp up limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 49.915702
+    },
+    {
+      "field": "Generators.g6.Ramp down limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 48.112993
+    },
+    {
+      "field": "Generators.g7.Bus",
+      "reason": "outside simplified UC scope",
+      "value": "b1"
+    },
+    {
+      "field": "Generators.g7.Initial power (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 143.231765
+    },
+    {
+      "field": "Generators.g7.Minimum uptime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 8
+    },
+    {
+      "field": "Generators.g7.Minimum downtime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 8
+    },
+    {
+      "field": "Generators.g7.Reserve eligibility",
+      "reason": "outside simplified UC scope",
+      "value": [
+        "r1"
+      ]
+    },
+    {
+      "field": "Generators.g7.Startup delays (h)",
+      "reason": "outside simplified UC scope",
+      "value": [
+        8
+      ]
+    },
+    {
+      "field": "Generators.g7.Ramp up limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 46.507551
+    },
+    {
+      "field": "Generators.g7.Ramp down limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 50.478419
+    },
+    {
+      "field": "Generators.g8.Bus",
+      "reason": "outside simplified UC scope",
+      "value": "b1"
+    },
+    {
+      "field": "Generators.g8.Initial power (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 271.528615
+    },
+    {
+      "field": "Generators.g8.Minimum uptime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 11
+    },
+    {
+      "field": "Generators.g8.Minimum downtime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 12
+    },
+    {
+      "field": "Generators.g8.Reserve eligibility",
+      "reason": "outside simplified UC scope",
+      "value": [
+        "r1"
+      ]
+    },
+    {
+      "field": "Generators.g8.Startup delays (h)",
+      "reason": "outside simplified UC scope",
+      "value": [
+        12
+      ]
+    },
+    {
+      "field": "Generators.g8.Ramp up limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 107.683194
+    },
+    {
+      "field": "Generators.g8.Ramp down limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 89.413706
+    },
+    {
+      "field": "Generators.g9.Bus",
+      "reason": "outside simplified UC scope",
+      "value": "b1"
+    },
+    {
+      "field": "Generators.g9.Initial power (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 163.377822
+    },
+    {
+      "field": "Generators.g9.Minimum uptime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 12
+    },
+    {
+      "field": "Generators.g9.Minimum downtime (h)",
+      "reason": "outside simplified UC scope",
+      "value": 12
+    },
+    {
+      "field": "Generators.g9.Reserve eligibility",
+      "reason": "outside simplified UC scope",
+      "value": [
+        "r1"
+      ]
+    },
+    {
+      "field": "Generators.g9.Startup delays (h)",
+      "reason": "outside simplified UC scope",
+      "value": [
+        12
+      ]
+    },
+    {
+      "field": "Generators.g9.Ramp up limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 111.525716
+    },
+    {
+      "field": "Generators.g9.Ramp down limit (MW)",
+      "reason": "outside simplified UC scope",
+      "value": 89.956666
+    }
+  ],
+  "time_varying_fields": [
+    "Buses.b1.Load (MW)"
+  ],
+  "assumptions": [
+    "Generators.g0: no Type field in v0.3; treated as thermal",
+    "Generators.g1: no Type field in v0.3; treated as thermal",
+    "Generators.g2: no Type field in v0.3; treated as thermal",
+    "Generators.g3: no Type field in v0.3; treated as thermal",
+    "Generators.g4: no Type field in v0.3; treated as thermal",
+    "Generators.g5: no Type field in v0.3; treated as thermal",
+    "Generators.g6: no Type field in v0.3; treated as thermal",
+    "Generators.g7: no Type field in v0.3; treated as thermal",
+    "Generators.g8: no Type field in v0.3; treated as thermal",
+    "Generators.g9: no Type field in v0.3; treated as thermal"
+  ],
+  "units": {
+    "g0": {
+      "fits_by_hour": [
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1301.1759119999972,
+            44.557890999999934,
+            0.043440000000000485
+          ],
+          "rmse": 4.3807065881236835e-12,
+          "max_abs_error": 4.547473508864641e-12
+        }
+      ],
+      "pmin_raw_mw": [
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0
+      ],
+      "pmax_raw_mw": [
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0
+      ],
+      "pmin_rounded_mw": [
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0
+      ],
+      "pmax_rounded_mw": [
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0
+      ],
+      "startup_cost_by_hour": [
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656,
+        140.624656
+      ],
+      "initial_status_h": 1,
+      "initial_on": true,
+      "must_run_by_hour": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "g1": {
+      "fits_by_hour": [
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1307.672409999997,
+            40.629745999999884,
+            0.05656600000000109
+          ],
+          "rmse": 5.136833805024412e-12,
+          "max_abs_error": 5.9117155615240335e-12
+        }
+      ],
+      "pmin_raw_mw": [
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0
+      ],
+      "pmax_raw_mw": [
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0
+      ],
+      "pmin_rounded_mw": [
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0,
+        44.0
+      ],
+      "pmax_rounded_mw": [
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0,
+        106.0
+      ],
+      "startup_cost_by_hour": [
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221,
+        146.106221
+      ],
+      "initial_status_h": 1,
+      "initial_on": true,
+      "must_run_by_hour": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "g2": {
+      "fits_by_hour": [
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1487.6673660000017,
+            46.37065799999981,
+            0.05409000000000145
+          ],
+          "rmse": 3.1897212314561663e-12,
+          "max_abs_error": 4.547473508864641e-12
+        }
+      ],
+      "pmin_raw_mw": [
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0
+      ],
+      "pmax_raw_mw": [
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0
+      ],
+      "pmin_rounded_mw": [
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0
+      ],
+      "pmax_rounded_mw": [
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0
+      ],
+      "startup_cost_by_hour": [
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162,
+        186.299162
+      ],
+      "initial_status_h": 2,
+      "initial_on": true,
+      "must_run_by_hour": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "g3": {
+      "fits_by_hour": [
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1366.982599999999,
+            38.14513199999989,
+            0.05276400000000075
+          ],
+          "rmse": 4.251340539674946e-12,
+          "max_abs_error": 5.002220859751105e-12
+        }
+      ],
+      "pmin_raw_mw": [
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0
+      ],
+      "pmax_raw_mw": [
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0
+      ],
+      "pmin_rounded_mw": [
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0,
+        37.0
+      ],
+      "pmax_rounded_mw": [
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0
+      ],
+      "startup_cost_by_hour": [
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992,
+        187.216992
+      ],
+      "initial_status_h": 4,
+      "initial_on": true,
+      "must_run_by_hour": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "g4": {
+      "fits_by_hour": [
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            1634.4757839999982,
+            41.977805999999916,
+            0.08358400000000081
+          ],
+          "rmse": 3.569114936971998e-12,
+          "max_abs_error": 4.547473508864641e-12
+        }
+      ],
+      "pmin_raw_mw": [
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0
+      ],
+      "pmax_raw_mw": [
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0
+      ],
+      "pmin_rounded_mw": [
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0
+      ],
+      "pmax_rounded_mw": [
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        103.0
+      ],
+      "startup_cost_by_hour": [
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791,
+        148.862791
+      ],
+      "initial_status_h": 3,
+      "initial_on": true,
+      "must_run_by_hour": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "g5": {
+      "fits_by_hour": [
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2517.8477669999984,
+            60.536308999999875,
+            0.007783000000000548
+          ],
+          "rmse": 7.091726252699273e-12,
+          "max_abs_error": 9.094947017729282e-12
+        }
+      ],
+      "pmin_raw_mw": [
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0
+      ],
+      "pmax_raw_mw": [
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0
+      ],
+      "pmin_rounded_mw": [
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0,
+        54.0
+      ],
+      "pmax_rounded_mw": [
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0,
+        209.0
+      ],
+      "startup_cost_by_hour": [
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407,
+        274.789407
+      ],
+      "initial_status_h": 5,
+      "initial_on": true,
+      "must_run_by_hour": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "g6": {
+      "fits_by_hour": [
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2088.875899999995,
+            61.50492999999987,
+            0.00828400000000079
+          ],
+          "rmse": 8.541506309028698e-12,
+          "max_abs_error": 1.0913936421275139e-11
+        }
+      ],
+      "pmin_raw_mw": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "pmax_raw_mw": [
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0
+      ],
+      "pmin_rounded_mw": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "pmax_rounded_mw": [
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0,
+        178.0
+      ],
+      "startup_cost_by_hour": [
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598,
+        271.344598
+      ],
+      "initial_status_h": -2,
+      "initial_on": false,
+      "must_run_by_hour": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "g7": {
+      "fits_by_hour": [
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            2489.497116000003,
+            61.5277929999998,
+            0.008731000000000927
+          ],
+          "rmse": 6.2085921548263334e-12,
+          "max_abs_error": 8.185452315956354e-12
+        }
+      ],
+      "pmin_raw_mw": [
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0
+      ],
+      "pmax_raw_mw": [
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0
+      ],
+      "pmin_rounded_mw": [
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0,
+        58.0
+      ],
+      "pmax_rounded_mw": [
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0,
+        189.0
+      ],
+      "startup_cost_by_hour": [
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602,
+        271.162602
+      ],
+      "initial_status_h": 6,
+      "initial_on": true,
+      "must_run_by_hour": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "g8": {
+      "fits_by_hour": [
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3111.1535830000025,
+            52.79918299999985,
+            0.00514900000000042
+          ],
+          "rmse": 7.377566286112869e-12,
+          "max_abs_error": 9.094947017729282e-12
+        }
+      ],
+      "pmin_raw_mw": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0
+      ],
+      "pmax_raw_mw": [
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0
+      ],
+      "pmin_rounded_mw": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0
+      ],
+      "pmax_rounded_mw": [
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0,
+        319.0
+      ],
+      "startup_cost_by_hour": [
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593,
+        460.794593
+      ],
+      "initial_status_h": 7,
+      "initial_on": true,
+      "must_run_by_hour": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "g9": {
+      "fits_by_hour": [
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        },
+        {
+          "raw_cost_form": "piecewise_linear",
+          "coefficients_abc": [
+            3888.9121789999913,
+            61.14924699999987,
+            0.006163000000000475
+          ],
+          "rmse": 1.2706913691780196e-11,
+          "max_abs_error": 1.8189894035458565e-11
+        }
+      ],
+      "pmin_raw_mw": [
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0
+      ],
+      "pmax_raw_mw": [
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0
+      ],
+      "pmin_rounded_mw": [
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0
+      ],
+      "pmax_rounded_mw": [
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0,
+        329.0
+      ],
+      "startup_cost_by_hour": [
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087,
+        516.263087
+      ],
+      "initial_status_h": 12,
+      "initial_on": true,
+      "must_run_by_hour": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "source": "J.E.Beasley. \"OR-Library: distributing test problems by electronic mail\", Journal of the Operational Research Society 41(11) (1990). DOI: 10.2307/2582903\nA. Frangioni, C. Gentile. \"Solving nonlinear single-unit commitment problems with ramping constraints\" Operations Research 54(4), p. 767 - 775, 2006. DOI: 10.1287/opre.1060.0309\n",
+  "license": "All of the material available from OR-Library is freely available for use. As such the MIT licence, reproduced below, applies:\n\nCopyright (c) (2010) (J E Beasley} Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. \n",
+  "grid_rule": "full_range_rational_v2",
+  "integer_power_assertion": true,
+  "demand_raw_mw": [
+    944.04964,
+    893.5999,
+    729.176382,
+    723.91824,
+    736.850427,
+    793.837316,
+    949.307783,
+    1158.922898,
+    1353.474149,
+    1414.013837,
+    1421.119434,
+    1440.000427,
+    1414.866509,
+    1301.319066,
+    1341.678858,
+    1353.047814,
+    1347.221224,
+    1309.987895,
+    1258.543371,
+    1275.596804,
+    1310.982678,
+    1243.621617,
+    1130.642622,
+    1025.053448
+  ],
+  "demand_rounded_mw": [
+    945.0,
+    894.0,
+    730.0,
+    724.0,
+    737.0,
+    794.0,
+    950.0,
+    1159.0,
+    1354.0,
+    1415.0,
+    1422.0,
+    1441.0,
+    1415.0,
+    1302.0,
+    1342.0,
+    1354.0,
+    1348.0,
+    1310.0,
+    1259.0,
+    1276.0,
+    1311.0,
+    1244.0,
+    1131.0,
+    1026.0
+  ]
+}
