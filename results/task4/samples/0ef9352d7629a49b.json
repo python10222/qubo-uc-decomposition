@@ -1,0 +1,56 @@
+{
+  "solver": "SA",
+  "seed": 1,
+  "parameters": {
+    "num_reads": 100,
+    "num_sweeps": 1000,
+    "num_sweeps_per_beta": 1,
+    "beta_schedule_type": "geometric",
+    "beta_range": null,
+    "initial_states_generator": "random",
+    "randomize_order": false,
+    "proposal_acceptance_criteria": "Metropolis",
+    "seed": 1,
+    "resolved_info": {
+      "beta_range": [
+        5.714523224009358e-10,
+        16.621617749055478
+      ],
+      "beta_schedule_type": "geometric",
+      "timing": {
+        "preprocessing_ns": 119340165,
+        "sampling_ns": 8391090330,
+        "postprocessing_ns": 1721186
+      }
+    }
+  },
+  "wall_seconds": 8.674764985000365,
+  "metadata": {
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "logical_cpu_count": 3,
+    "scip_threads": 1,
+    "python": "3.12.14",
+    "libraries": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pyscipopt": "6.3.0",
+      "torch": "2.15.0+cpu",
+      "dimod": "0.12.23",
+      "dwave-samplers": "1.8.0",
+      "simulated-bifurcation": "2.0.0"
+    },
+    "scip_version": "10.0.2",
+    "parameters": {
+      "limits/gap": 0.0,
+      "limits/absgap": 0.0,
+      "numerics/feastol": 1e-08,
+      "parallel/maxnthreads": 1,
+      "randomization/randomseedshift": 0
+    },
+    "dtype": "float64",
+    "threads": 1,
+    "omp_threads": "1",
+    "openblas_threads": "1",
+    "cpu_quota": "200000 100000"
+  }
+}
