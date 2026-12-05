@@ -8,36 +8,36 @@
 
 ## Gaps as a percentage of z_disc
 
-Each row uses the smallest multiplier with a proven feasible ground state for all five instances. Percentages use each instance’s own z_disc. Seed percentages are averaged within instance, then defined instance means receive equal weight.
+Each row uses the smallest multiplier with a proven feasible ground state for all five instances. G_disc and G_pen use one percentage per measured instance across solvers. For G_solv, each seed’s gap is divided by its instance’s z_disc. These percentages are averaged within instance, then across the instances with a defined value. The last column gives their count.
 
-| B | Penalty | Multiplier | Solver | Pipeline | G_disc (%) | G_pen (%) | G_solv (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 2 | slack | 4096 | SA | +ED | 0.578296 | 0 | 12.36655 |
-| 2 | slack | 4096 | SA | raw | 0.578296 | 0 |  |
-| 2 | unbalanced | 512 | SA | +ED | 0.578296 | 0.6245697 |  |
-| 2 | unbalanced | 512 | SA | raw | 0.578296 | 0.6245697 |  |
-| 3 | slack | 4096 | SA | +ED | 0.2146727 | 0 |  |
-| 3 | slack | 4096 | SA | raw | 0.2146727 | 0 |  |
-| 3 | unbalanced | 512 | SA | +ED | 0.2146727 | 0.3352836 |  |
-| 3 | unbalanced | 512 | SA | raw | 0.2146727 | 0.3352836 |  |
-| 3 | unbalanced | 512 | SB | +ED | 0.1677224 | 0.5287045 |  |
-| 3 | unbalanced | 512 | SB | raw | 0.1677224 | 0.5287045 |  |
-| 4 | slack | 4096 | SA | +ED | 0.09621342 | 0 |  |
-| 4 | slack | 4096 | SA | raw | 0.09621342 | 0 |  |
-| 4 | slack | 4096 | SB | +ED | 0.09621342 | 0 | 6.372804 |
-| 4 | slack | 4096 | SB | raw | 0.09621342 | 0 |  |
-| 4 | unbalanced | 64 | SA | +ED | 0.09621342 | 0.1529285 |  |
-| 4 | unbalanced | 64 | SA | raw | 0.09621342 | 0.1529285 |  |
-| 4 | unbalanced | 64 | SB | +ED | 0.09621342 | 0.1529285 | 6.433107 |
-| 4 | unbalanced | 64 | SB | raw | 0.09621342 | 0.1529285 |  |
-| 5 | slack | 4096 | SA | +ED | 0.03928451 | 0 | 9.548749 |
-| 5 | slack | 4096 | SA | raw | 0.03928451 | 0 |  |
-| 5 | unbalanced | 8 | SA | +ED | 0.03928451 | 0.05624874 | 4.342073 |
-| 5 | unbalanced | 8 | SA | raw | 0.03928451 | 0.05624874 |  |
-| 6 | slack | 4096 | SA | +ED | 0.01845569 | 0 |  |
-| 6 | slack | 4096 | SA | raw | 0.01845569 | 0 |  |
-| 6 | unbalanced | 1 | SA | +ED | 0.01845569 | 0.03292259 | 5.958767 |
-| 6 | unbalanced | 1 | SA | raw | 0.01845569 | 0.03292259 |  |
+| B | Penalty | Multiplier | Solver | Pipeline | G_disc (%) | G_pen (%) | G_solv (%) | Instances with G_solv |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 | slack | 4096 | SA | +ED | 0.578296 | 0 | 12.36655 | 1 |
+| 2 | slack | 4096 | SA | raw | 0.578296 | 0 |  | 0 |
+| 2 | unbalanced | 512 | SA | +ED | 0.578296 | 0.6245697 |  | 0 |
+| 2 | unbalanced | 512 | SA | raw | 0.578296 | 0.6245697 |  | 0 |
+| 3 | slack | 4096 | SA | +ED | 0.2146727 | 0 |  | 0 |
+| 3 | slack | 4096 | SA | raw | 0.2146727 | 0 |  | 0 |
+| 3 | unbalanced | 512 | SA | +ED | 0.2146727 | 0.3352836 |  | 0 |
+| 3 | unbalanced | 512 | SA | raw | 0.2146727 | 0.3352836 |  | 0 |
+| 3 | unbalanced | 512 | SB | +ED | 0.2146727 | 0.3352836 |  | 0 |
+| 3 | unbalanced | 512 | SB | raw | 0.2146727 | 0.3352836 |  | 0 |
+| 4 | slack | 4096 | SA | +ED | 0.09621342 | 0 |  | 0 |
+| 4 | slack | 4096 | SA | raw | 0.09621342 | 0 |  | 0 |
+| 4 | slack | 4096 | SB | +ED | 0.09621342 | 0 | 6.372804 | 4 |
+| 4 | slack | 4096 | SB | raw | 0.09621342 | 0 |  | 0 |
+| 4 | unbalanced | 64 | SA | +ED | 0.09621342 | 0.1529285 |  | 0 |
+| 4 | unbalanced | 64 | SA | raw | 0.09621342 | 0.1529285 |  | 0 |
+| 4 | unbalanced | 64 | SB | +ED | 0.09621342 | 0.1529285 | 6.433107 | 2 |
+| 4 | unbalanced | 64 | SB | raw | 0.09621342 | 0.1529285 |  | 0 |
+| 5 | slack | 4096 | SA | +ED | 0.03928451 | 0 | 9.548749 | 2 |
+| 5 | slack | 4096 | SA | raw | 0.03928451 | 0 |  | 0 |
+| 5 | unbalanced | 8 | SA | +ED | 0.03928451 | 0.05624874 | 4.342073 | 1 |
+| 5 | unbalanced | 8 | SA | raw | 0.03928451 | 0.05624874 |  | 0 |
+| 6 | slack | 4096 | SA | +ED | 0.01845569 | 0 |  | 0 |
+| 6 | slack | 4096 | SA | raw | 0.01845569 | 0 |  | 0 |
+| 6 | unbalanced | 1 | SA | +ED | 0.01845569 | 0.03292259 | 5.958767 | 5 |
+| 6 | unbalanced | 1 | SA | raw | 0.01845569 | 0.03292259 |  | 0 |
 
 ## Ten-unit results
 

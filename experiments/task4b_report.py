@@ -77,17 +77,19 @@ def percentage_rows(runs, grounds):
         qualifying = [m for m in MULTIPLIERS if set(INSTANCES) <= set(
             arm.loc[(arm.lambda2_multiplier == m) & arm.verdict.eq("feasible"), "instance"])]
         if not qualifying:
-            yield [depth, penalty, "None established", "", "", "", "", ""]
+            yield [depth, penalty, "None established", "", "", "", "", "", ""]
             continue
         mult = min(qualifying)
         rows = runs[(runs.B == depth) & (runs.penalty == penalty) &
                     (runs.lambda2_multiplier == mult) & runs.instance.isin(INSTANCES)]
         if rows.empty:
-            yield [depth, penalty, mult, "", "", "", "", ""]
+            yield [depth, penalty, mult, "", "", "", "", "", ""]
+        instances = rows.drop_duplicates("instance")
+        fixed = instances[["G_disc", "G_pen"]].div(instances.z_disc, axis=0).mean() * 100
         for (solver, pipeline), group in rows.groupby(["solver", "pipeline"]):
-            percentages = group[METRICS[:3]].div(group.z_disc, axis=0) * 100
-            means = percentages.groupby(group.instance).mean().mean()
-            yield [depth, penalty, mult, solver, pipeline, *map(fmt, means)]
+            solver_pct = (100 * group.G_solv / group.z_disc).groupby(group.instance).mean()
+            yield [depth, penalty, mult, solver, pipeline, *map(fmt, fixed),
+                   fmt(solver_pct.mean()), solver_pct.count()]
 
 
 def main():
@@ -101,10 +103,12 @@ def main():
                 ", ".join(complete) if complete else "No complete configs yet.",
                 "## Gaps as a percentage of z_disc",
                 "Each row uses the smallest multiplier with a proven feasible ground state for all five "
-                "instances. Percentages use each instance’s own z_disc. Seed percentages are averaged "
-                "within instance, then defined instance means receive equal weight.",
+                "instances. G_disc and G_pen use one percentage per measured instance across solvers. "
+                "For G_solv, each seed’s gap is divided by its instance’s z_disc. These percentages "
+                "are averaged within instance, then across the instances with a defined value. "
+                "The last column gives their count.",
                 table(["B", "Penalty", "Multiplier", "Solver", "Pipeline", "G_disc (%)", "G_pen (%)",
-                       "G_solv (%)"], percentage_rows(runs, grounds)),
+                       "G_solv (%)", "Instances with G_solv"], percentage_rows(runs, grounds)),
                 "## Ten-unit results",
                 "Ground-state counts cover distinct instances with saved runs in each row. "
                 "An exact solve without a proof counts as unproven. G_disc and G_pen use one "
